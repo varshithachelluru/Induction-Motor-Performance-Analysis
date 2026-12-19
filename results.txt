@@ -1,0 +1,28 @@
+
+INDUCTION MOTOR PERFORMANCE ANALYSIS
+Motor Specifications:
+Supply Frequency: 50 Hz
+Number of Poles: 4
+Phase Voltage: 230 V
+
+1. Synchronous Speed
+   1500 RPM
+
+2. Maximum Torque
+   Maximum Torque: 197.21 Nm
+   Slip at Maximum Torque: 0.1460
+   Speed at Maximum Torque: 1281 RPM
+
+3. Operating Point (4% Slip)
+   Rotor Current: 27.89 A
+   Electromagnetic Torque: 111.43 Nm
+   Motor Speed: 1440 RPM
+
+4. Analysis Results
+   - Torque-Slip Characteristics generated.
+   - Torque-Speed Characteristics generated.
+   - Maximum Torque identified.
+   - Rotor Current calculated.
+
+Software Used: MATLAB
+Model: Simplified Equivalent Circuit Model
