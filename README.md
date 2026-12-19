@@ -37,3 +37,11 @@ The analysis uses a simplified approximate equivalent-circuit model with rotor p
 
 ## Author
 Varshitha Chelluru
+
+## Torque-Slip Characteristics
+
+![Torque-Slip Graph](torque_slip.png)
+
+## Torque-Speed Characteristics
+
+![Torque-Speed Graph](torque_speed.png)
